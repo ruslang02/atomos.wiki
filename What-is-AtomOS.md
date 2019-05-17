@@ -15,5 +15,5 @@ November 2017   Moved to GitHub, first available version - 0.4
 April 2018      Version 0.6
 November 2018   Minor project reset, version 0.7
 
-Feb-Mar 2019    Estimated release of 0.8, support for non-official apps
+May 2019    Release of 0.8
 ```
